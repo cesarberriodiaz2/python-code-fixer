@@ -1,0 +1,13 @@
+# Python Code Fixer - Dependencias
+
+# Para análisis estático
+pylint==3.0.3
+flake8==7.0.0
+black==24.3.0
+
+# Para type checking
+mypy==1.8.0
+
+# Utilidades
+click==8.1.7
+colorama==0.4.6
